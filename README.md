@@ -1,6 +1,6 @@
 # Jesse Yan
 
-Quantitative Trading Analyst at **Wolverine Trading** in Chicago. I work on ultra-low-latency, FPGA-based options trading strategies: root-causing latency and fill-rate gaps across hardware, software, and exchange layers, and building the pipelines and dashboards that track them across 20+ options exchanges.
+Quantitative Trading Analyst at a market-making firm in Chicago. I work on ultra-low-latency strategies.
 
 MS Financial Mathematics, University of Chicago · BS Actuarial Science, UIUC
 
